@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>YouTube 2017</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- App Header (Thanh màu đỏ) -->
+    <header class="app-header">
+        <div class="header-left">
+            <span class="logo-text">YouTube</span>
+        </div>
+        <div class="header-right">
+            <i class="material-icons">cast</i>
+            <i class="material-icons">videocam</i>
+            <i class="material-icons">search</i>
+            <div class="profile-pic">T</div>
+        </div>
+    </header>
+
+    <!-- Main Content (Danh sách Video) -->
+    <main class="app-content" id="home-feed">
+        <!-- Video Card 1 -->
+        <div class="video-card">
+            <div class="thumbnail">
+                <!-- Dùng ảnh giả lập làm Thumbnail -->
+                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80" alt="Video thumbnail">
+                <span class="duration">6:14</span>
+            </div>
+            <div class="video-info">
+                <div class="channel-avatar">
+                    <img src="https://i.pravatar.cc/100?img=1" alt="Avatar">
+                </div>
+                <div class="video-text">
+                    <h3 class="video-title">Fix You - Coldplay (Indian Version) | Tushar Lall</h3>
+                    <p class="video-meta">Tushar Lall • 798K views • 9 months ago</p>
+                </div>
+                <i class="material-icons more-options">more_vert</i>
+            </div>
+        </div>
+
+        <!-- Video Card 2 -->
+        <div class="video-card">
+            <div class="thumbnail">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" alt="Video thumbnail">
+                <span class="duration">14:21</span>
+            </div>
+            <div class="video-info">
+                <div class="channel-avatar">
+                    <img src="https://i.pravatar.cc/100?img=2" alt="Avatar">
+                </div>
+                <div class="video-text">
+                    <h3 class="video-title">How to Make an Attractive City</h3>
+                    <p class="video-meta">The School of Life • 1.1M views • 1 year ago</p>
+                </div>
+                <i class="material-icons more-options">more_vert</i>
+            </div>
+        </div>
+    </main>
+
+    <!-- Watch Player View (Mô phỏng ảnh 3 - Video TED-Ed) -->
+    <div id="watch-player" class="hidden">
+        <div class="video-player">
+            <!-- Nút back ảo -->
+            <i class="material-icons back-btn" onclick="closePlayer()">keyboard_arrow_down</i>
+            <div class="play-controls">
+                <i class="material-icons">skip_previous</i>
+                <i class="material-icons play-icon">play_arrow</i>
+                <i class="material-icons">skip_next</i>
+            </div>
+            <div class="progress-bar"><div class="progress"></div></div>
+        </div>
+        <div class="video-details">
+            <div class="title-row">
+                <h2>Urbanization and the future of cities - Vance Kite</h2>
+                <i class="material-icons">arrow_drop_down</i>
+            </div>
+            <p class="views">813K views</p>
+            <div class="action-buttons">
+                <div class="action"><i class="material-icons">thumb_up</i><span>7K</span></div>
+                <div class="action"><i class="material-icons">thumb_down</i><span>416</span></div>
+                <div class="action"><i class="material-icons">reply</i><span>Share</span></div>
+                <div class="action"><i class="material-icons">file_download</i><span>Download</span></div>
+                <div class="action"><i class="material-icons">playlist_add</i><span>Add to</span></div>
+            </div>
+            <div class="channel-info">
+                <div class="channel-avatar-large">TE</div>
+                <div class="channel-name">
+                    <h3>TED-Ed</h3>
+                    <p>5M subscribers</p>
+                </div>
+                <div class="subscribe-btn">SUBSCRIBE</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <div class="nav-item active" onclick="switchTab(this)">
+            <i class="material-icons">home</i>
+            <span>Home</span>
+        </div>
+        <div class="nav-item" onclick="switchTab(this)">
+            <i class="material-icons">whatshot</i>
+            <span>Trending</span>
+        </div>
+        <div class="nav-item" onclick="switchTab(this)">
+            <i class="material-icons">subscriptions</i>
+            <span>Subscriptions</span>
+        </div>
+        <div class="nav-item" onclick="switchTab(this)">
+            <i class="material-icons">folder</i>
+            <span>Library</span>
+        </div>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
